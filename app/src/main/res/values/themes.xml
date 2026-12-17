@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 仅用于启动窗口；应用内视觉由 Compose 的 Material 2 主题提供。 -->
+    <style name="Theme.Iris" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>
+
